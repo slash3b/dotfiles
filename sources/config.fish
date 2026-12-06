@@ -186,21 +186,3 @@ function goget
     echo "installed $goversion!"
 
 end
-
-# switch i3 color theme: `i3theme` lists, `i3theme graphite` applies
-function i3theme
-    set -l dir ~/.config/i3/themes
-    if test (count $argv) -eq 0
-        echo "current: "(basename (readlink ~/.config/i3/theme.conf) .conf)
-        for f in $dir/*.conf
-            echo "  "(basename $f .conf)
-        end
-        return
-    end
-    if not test -f $dir/$argv[1].conf
-        echo "no such theme: $argv[1]"
-        return 1
-    end
-    ln -sfn $dir/$argv[1].conf ~/.config/i3/theme.conf
-    and i3-msg -q restart
-end
