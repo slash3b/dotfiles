@@ -157,7 +157,25 @@ bindsym $mod+r mode "resize"
 bar {
         status_command $barcmd -c ~/.config/i3/status.conf
         position top
+
+        # Alabaster colors, same as the terminal
+        colors {
+                background #F7F7F7
+                statusline #434343
+                separator  #BBBBBB
+                #                  border  bg      text
+                focused_workspace  #325CC0 #325CC0 #F7F7F7
+                active_workspace   #DDDDDD #DDDDDD #434343
+                inactive_workspace #F7F7F7 #F7F7F7 #777777
+                urgent_workspace   #AA3731 #AA3731 #F7F7F7
+        }
 }
+
+# window borders        border  bg      text    indicator child_border
+client.focused          #325CC0 #325CC0 #F7F7F7 #325CC0   #325CC0
+client.focused_inactive #BBBBBB #DDDDDD #434343 #BBBBBB   #BBBBBB
+client.unfocused        #BBBBBB #F7F7F7 #777777 #BBBBBB   #BBBBBB
+client.urgent           #AA3731 #AA3731 #F7F7F7 #AA3731   #AA3731
 
 # audio controls
 # bindsym XF86AudioRaiseVolume exec pactl set-sink-volume 0 +5% #increase sound volume
