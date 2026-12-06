@@ -4,19 +4,18 @@
 
 ### EXPORT ###
 set fish_greeting # Supresses fish's intro message
-set EDITOR nvim # $EDITOR use Emacs in terminal
+set -x EDITOR nvim
 
-### SET MANPAGER
-### Uncomment only one of these!
+### LESS / PAGER
+### options live in $LESS so they apply to every less invocation,
+### including manual pipes like `jq -C . | less` (not only PAGER users).
+### -R colors, -S chop long lines, -F quit if fits one screen, -i smart-case search
+set -x LESS "-R -S -F -i"
 
 ### "nvim" as manpager
 #set -x MANPAGER "nvim +Man!"
-
-### "less" as manpager
-### less with no wrap lines and with colors.
-set -x MANPAGER "less -S -R"
-
-set -x PAGER "less -S -R"
+set -x MANPAGER less
+set -x PAGER less
 
 # review this
 # https://unix.stackexchange.com/questions/267885/how-do-i-scale-i3-window-manager-for-my-hidpi-display
