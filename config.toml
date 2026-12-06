@@ -202,6 +202,15 @@ dest = "~/.config/i3/status.conf"
 src = "i3/seattle.jpg"
 dest = "~/.config/i3/seattle.jpg"
 
+[[dotfiles.dir]]
+src = "i3/themes"
+dest = "~/.config/i3/themes"
+
+# default i3 theme; switch later with `i3theme <name>` (fish)
+[[dotfiles.file]]
+src = "i3/themes/alabaster.conf"
+dest = "~/.config/i3/theme.conf"
+
 [[dotfiles.file]]
 src = "picom/picom.conf"
 dest = "~/.config/picom/picom.conf"
