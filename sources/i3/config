@@ -254,6 +254,3 @@ hide_edge_borders both
 
 # size GTK file choosers relative to the screen (works on any resolution/DPI) and center them
 for_window [window_role="GtkFileChooserDialog"] resize set 60 ppt 65 ppt, move position center
-
-# ghostty asks for no decorations (_MOTIF_WM_HINTS), so i3 drops its title bar
-for_window [class="com.mitchellh.ghostty"] border normal

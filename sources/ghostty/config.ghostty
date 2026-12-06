@@ -20,3 +20,4 @@ window-padding-balance = true
 
 # Let i3 draw the title bar, as it does for Alacritty, instead of a GTK header bar.
 gtk-titlebar = false
+window-decoration = server
