@@ -295,6 +295,12 @@ src = "claude/hooks/notify.sh"
 dest = "~/.claude/hooks/notify.sh"
 mode = "copy"
 
+# from https://github.com/janestreet/agent_skills
+[[dotfiles.file]]
+src = "claude/skills/socratic-tutor/SKILL.md"
+dest = "~/.claude/skills/socratic-tutor/SKILL.md"
+mode = "copy"
+
 [[scripts]]
 bin = "claude"
 run = "curl -fsSL https://claude.ai/install.sh | bash"
